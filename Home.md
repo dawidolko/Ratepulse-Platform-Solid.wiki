@@ -1,5 +1,7 @@
 # Ratepulse
 
+![Ratepulse: a picture of the project above a band with its logo, its name and ratepulse.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Ratepulse-Platform-Solid/images/banner.jpg)
+
 Ratepulse shows exchange rates and the price of gold with their history and context: how today's rate compares with the last 30, 90 or 365 days, how far a currency has moved this year, and what a holiday budget buys now compared with earlier. Złoty rates come from the National Bank of Poland (NBP); rates for other base currencies come from the European Central Bank (ECB) euro reference rates via the Frankfurter API.
 
 The site is fully static and bilingual (Polish at `/`, English at `/en/`), with no accounts, ads or tracking. A scheduled job commits fresh snapshots to `data/`, and each visit also asks both sources for the latest fixing directly, falling back to the snapshot if that fails.
@@ -18,6 +20,12 @@ The site is fully static and bilingual (Polish at `/`, English at `/en/`), with 
 - Source and fixing date on every screen, light and dark themes, an accessibility panel
 
 The rates are reference rates for information only; banks and exchange offices apply their own rates.
+
+![Exchange rates today in the light theme](https://raw.githubusercontent.com/dawidolko/Ratepulse-Platform-Solid/main/docs/screenshots/today-light.webp)
+
+![Rate history of three currencies over five years](https://raw.githubusercontent.com/dawidolko/Ratepulse-Platform-Solid/main/docs/screenshots/history-dark.webp)
+
+![Trip calculator comparing today with a year ago](https://raw.githubusercontent.com/dawidolko/Ratepulse-Platform-Solid/main/docs/screenshots/trip-light.webp)
 
 ## Tech stack
 

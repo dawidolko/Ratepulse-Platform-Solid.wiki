@@ -51,3 +51,5 @@ flowchart LR
 ```
 
 Long histories always come from the snapshot; only the latest fixing is fetched live.
+
+![About the data with the section list](https://raw.githubusercontent.com/dawidolko/Ratepulse-Platform-Solid/main/docs/screenshots/data-light.webp)
